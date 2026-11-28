@@ -1,4 +1,4 @@
-# Hyprland plugin requalification, 2026-11-27T17:00:01Z
+# Hyprland plugin requalification, 2026-11-28T15:51:32Z
 
 CI requalification of the Cua Hyprland plugin per Hyprland build. Not native certification and not a package: the reviewed kit/profile process stays the release gate.
 
@@ -31,7 +31,7 @@ CI requalification of the Cua Hyprland plugin per Hyprland build. Not native cer
 
 Upstream Hyprland: [v0.57.2](https://github.com/hyprwm/Hyprland/releases/tag/v0.57.2) (packaged).
 
-Omarchy `cua-hyprland-plugin 0.47.8-11` on omarchy-edge: NOT installable.
+Omarchy `cua-hyprland-plugin 0.47.8-12` on omarchy-edge: installable.
 
 Omarchy `cua-hyprland-plugin 0.47.8-10` on omarchy-rc: installable.
 
