@@ -1,4 +1,4 @@
-# Hyprland plugin requalification, 2026-12-05T15:57:28Z
+# Hyprland plugin requalification, 2026-12-06T15:58:53Z
 
 CI requalification of the Cua Hyprland plugin per Hyprland build. Not native certification and not a package: the reviewed kit/profile process stays the release gate.
 
@@ -10,11 +10,11 @@ CI requalification of the Cua Hyprland plugin per Hyprland build. Not native cer
 | omarchy-edge | 0.57.2-2 | `9afded099cfa1866` | cua-driver-rs-v0.38.0 (`aa330aebe172`) | **FAIL** | n/a | n/a | n/a | **FAIL** |
 | omarchy-edge | 0.57.2-2 | `9afded099cfa1866` | cua-driver-rs-v0.33.2 (`5b3d63841bb6`) | **FAIL** | n/a | n/a | n/a | **FAIL** |
 | omarchy-edge | 0.57.2-2 | `9afded099cfa1866` | main (`48b1b7fa3712`) | pass | pass (21/21) | pass | pass | pass |
-| omarchy-rc | 0.57.2-12 | `e2e40c9f8daa4146` | main (`48b1b7fa3712`) | **FAIL** | n/a | n/a | n/a | **FAIL** |
 | omarchy-rc | 0.57.2-12 | `e2e40c9f8daa4146` | cua-driver-rs-v0.38.0 (`aa330aebe172`) | **FAIL** | n/a | n/a | n/a | **FAIL** |
+| omarchy-rc | 0.57.2-12 | `e2e40c9f8daa4146` | main (`48b1b7fa3712`) | **FAIL** | n/a | n/a | n/a | **FAIL** |
 | omarchy-rc | 0.57.2-12 | `e2e40c9f8daa4146` | cua-driver-rs-v0.33.2 (`5b3d63841bb6`) | **FAIL** | n/a | n/a | n/a | **FAIL** |
-| omarchy-stable | 0.57.2-12 | `e2e40c9f8daa4146` | main (`48b1b7fa3712`) | **FAIL** | n/a | n/a | n/a | **FAIL** |
 | omarchy-stable | 0.57.2-12 | `e2e40c9f8daa4146` | cua-driver-rs-v0.38.0 (`aa330aebe172`) | **FAIL** | n/a | n/a | n/a | **FAIL** |
+| omarchy-stable | 0.57.2-12 | `e2e40c9f8daa4146` | main (`48b1b7fa3712`) | **FAIL** | n/a | n/a | n/a | **FAIL** |
 | omarchy-stable | 0.57.2-12 | `e2e40c9f8daa4146` | cua-driver-rs-v0.33.2 (`5b3d63841bb6`) | **FAIL** | n/a | n/a | n/a | **FAIL** |
 
 ## Header and module hashes
