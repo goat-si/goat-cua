@@ -103,7 +103,7 @@
   "current": {
     "arch": {
       "cua-driver-rs-v0.38.0": {
-        "checked_at": "2026-12-13T22:15:20Z",
+        "checked_at": "2026-12-15T02:41:43Z",
         "status": "fail",
         "tree": "aa330aebe172dcc6372a23965fd01ab8c50da03f"
       },
@@ -115,7 +115,7 @@
     },
     "omarchy-edge": {
       "cua-driver-rs-v0.38.0": {
-        "checked_at": "2026-12-13T22:15:20Z",
+        "checked_at": "2026-12-15T02:41:43Z",
         "status": "fail",
         "tree": "aa330aebe172dcc6372a23965fd01ab8c50da03f"
       },
@@ -127,24 +127,24 @@
     },
     "omarchy-rc": {
       "cua-driver-rs-v0.38.0": {
-        "checked_at": "2026-12-13T22:15:10Z",
+        "checked_at": "2026-12-15T02:41:52Z",
         "status": "fail",
         "tree": "aa330aebe172dcc6372a23965fd01ab8c50da03f"
       },
       "main": {
-        "checked_at": "2026-12-13T22:15:13Z",
+        "checked_at": "2026-12-15T02:41:32Z",
         "status": "fail",
         "tree": "48b1b7fa3712b4bad2b6ffbbfd9d4c67666fe08f"
       }
     },
     "omarchy-stable": {
       "cua-driver-rs-v0.38.0": {
-        "checked_at": "2026-12-13T22:15:10Z",
+        "checked_at": "2026-12-15T02:41:52Z",
         "status": "fail",
         "tree": "aa330aebe172dcc6372a23965fd01ab8c50da03f"
       },
       "main": {
-        "checked_at": "2026-12-13T22:15:13Z",
+        "checked_at": "2026-12-15T02:41:32Z",
         "status": "fail",
         "tree": "48b1b7fa3712b4bad2b6ffbbfd9d4c67666fe08f"
       }
@@ -153,13 +153,72 @@
   "detection_errors": {},
   "entries": [
     {
+      "abi_key": "22c5514103f552f2",
+      "built_from_channel": "omarchy-rc",
+      "channels": [
+        "omarchy-rc",
+        "omarchy-stable"
+      ],
+      "checked_at": "2026-12-15T02:41:52Z",
+      "checks": {
+        "build": {
+          "status": "fail",
+          "step": "setup"
+        },
+        "ctest": {
+          "reason": "not built",
+          "status": "unavailable"
+        },
+        "load": {
+          "reason": "not reached",
+          "status": "unavailable"
+        },
+        "smoke": {
+          "reason": "not reached",
+          "status": "unavailable"
+        }
+      },
+      "compiler": null,
+      "detection_drift": {},
+      "error": "CalledProcessError: Command '['pacman', '-U', '--noconfirm', 'https://pkgs.omarchy.org/rc/x86_64/omarchy-keyring-20261203-2-any.pkg.tar.zst']' returned non-zero exit status 1.",
+      "hyprland": {
+        "package_version": "0.57.2-12.1"
+      },
+      "plugin": {
+        "driver_version": "0.38.0",
+        "module_sha256": null,
+        "options": null,
+        "refs": [
+          "cua-driver-rs-v0.38.0"
+        ],
+        "tree": "aa330aebe172dcc6372a23965fd01ab8c50da03f"
+      },
+      "run_url": "https://github.com/goat-si/goat-cua/actions/runs/49448631531",
+      "runtime": null,
+      "status": "fail",
+      "tracked_packages": {
+        "aquamarine": "0.16.0-1.4",
+        "gcc": "16.2.1+r23+gd564253eb6c8-1",
+        "glibc": "2.44+r78+gfcfb867c58ab-1",
+        "hyprcursor": "0.1.14-1",
+        "hyprgraphics": "0.7.0-1",
+        "hyprland": "0.57.2-12.1",
+        "hyprlang": "0.6.8-5",
+        "hyprutils": "0.14.4-1",
+        "libgcc": "16.2.1+r23+gd564253eb6c8-1",
+        "libstdc++": "16.2.1+r23+gd564253eb6c8-1",
+        "libxkbcommon": "1.13.2-1",
+        "wayland": "1.26.0-1"
+      }
+    },
+    {
       "abi_key": "377b426b5bca26fa",
       "built_from_channel": "arch",
       "channels": [
         "arch",
         "omarchy-edge"
       ],
-      "checked_at": "2026-12-13T22:15:20Z",
+      "checked_at": "2026-12-15T02:41:43Z",
       "checks": {
         "build": {
           "status": "fail",
@@ -199,7 +258,7 @@
         ],
         "tree": "aa330aebe172dcc6372a23965fd01ab8c50da03f"
       },
-      "run_url": "https://github.com/goat-si/goat-cua/actions/runs/49171041357",
+      "run_url": "https://github.com/goat-si/goat-cua/actions/runs/49448631531",
       "runtime": {
         "basename": "libstdc++.so.6.0.36",
         "packages": {
@@ -311,7 +370,7 @@
         "omarchy-rc",
         "omarchy-stable"
       ],
-      "checked_at": "2026-12-13T22:15:13Z",
+      "checked_at": "2026-12-15T02:41:32Z",
       "checks": {
         "build": {
           "status": "fail",
@@ -345,66 +404,7 @@
         ],
         "tree": "48b1b7fa3712b4bad2b6ffbbfd9d4c67666fe08f"
       },
-      "run_url": "https://github.com/goat-si/goat-cua/actions/runs/49171041357",
-      "runtime": null,
-      "status": "fail",
-      "tracked_packages": {
-        "aquamarine": "0.16.0-1.4",
-        "gcc": "16.2.1+r23+gd564253eb6c8-1",
-        "glibc": "2.44+r78+gfcfb867c58ab-1",
-        "hyprcursor": "0.1.14-1",
-        "hyprgraphics": "0.7.0-1",
-        "hyprland": "0.57.2-12.1",
-        "hyprlang": "0.6.8-5",
-        "hyprutils": "0.14.4-1",
-        "libgcc": "16.2.1+r23+gd564253eb6c8-1",
-        "libstdc++": "16.2.1+r23+gd564253eb6c8-1",
-        "libxkbcommon": "1.13.2-1",
-        "wayland": "1.26.0-1"
-      }
-    },
-    {
-      "abi_key": "22c5514103f552f2",
-      "built_from_channel": "omarchy-rc",
-      "channels": [
-        "omarchy-rc",
-        "omarchy-stable"
-      ],
-      "checked_at": "2026-12-13T22:15:10Z",
-      "checks": {
-        "build": {
-          "status": "fail",
-          "step": "setup"
-        },
-        "ctest": {
-          "reason": "not built",
-          "status": "unavailable"
-        },
-        "load": {
-          "reason": "not reached",
-          "status": "unavailable"
-        },
-        "smoke": {
-          "reason": "not reached",
-          "status": "unavailable"
-        }
-      },
-      "compiler": null,
-      "detection_drift": {},
-      "error": "CalledProcessError: Command '['pacman', '-U', '--noconfirm', 'https://pkgs.omarchy.org/rc/x86_64/omarchy-keyring-20261203-2-any.pkg.tar.zst']' returned non-zero exit status 1.",
-      "hyprland": {
-        "package_version": "0.57.2-12.1"
-      },
-      "plugin": {
-        "driver_version": "0.38.0",
-        "module_sha256": null,
-        "options": null,
-        "refs": [
-          "cua-driver-rs-v0.38.0"
-        ],
-        "tree": "aa330aebe172dcc6372a23965fd01ab8c50da03f"
-      },
-      "run_url": "https://github.com/goat-si/goat-cua/actions/runs/49171041357",
+      "run_url": "https://github.com/goat-si/goat-cua/actions/runs/49448631531",
       "runtime": null,
       "status": "fail",
       "tracked_packages": {
@@ -6357,9 +6357,9 @@
       }
     }
   ],
-  "generated_at": "2026-12-13T22:15:45Z",
+  "generated_at": "2026-12-15T02:42:16Z",
   "note": "CI requalification of the Cua Hyprland plugin per Hyprland build. Not native certification and not a package: the reviewed kit/profile process stays the release gate.",
-  "run_url": "https://github.com/goat-si/goat-cua/actions/runs/49171041357",
+  "run_url": "https://github.com/goat-si/goat-cua/actions/runs/49448631531",
   "schema": 1,
   "tracked_packages": [
     "hyprland",
